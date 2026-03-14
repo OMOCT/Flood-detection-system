@@ -1,0 +1,3 @@
+JSP_TRIG = 23
+JSP_ECHO = 24
+
